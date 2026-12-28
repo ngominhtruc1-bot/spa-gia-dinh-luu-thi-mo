@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://ngominhtruc1-bot.github.io/spa-gia-dinh-luu-thi-mo/sitemap.xml
+Sitemap: https://spagiadinh.luuthimo.com/sitemap.xml

@@ -1,5 +1,5 @@
 import re, pathlib, json, datetime
-B = 'https://ngominhtruc1-bot.github.io/spa-gia-dinh-luu-thi-mo/'
+B = 'https://spagiadinh.luuthimo.com/'
 root = pathlib.Path(__file__).parent
 today = datetime.date.today().isoformat()
 org = {'@context': 'https://schema.org', '@type': ['HealthAndBeautyBusiness', 'LocalBusiness'],
